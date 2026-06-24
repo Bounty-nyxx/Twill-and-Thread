@@ -1,0 +1,6 @@
+{
+  "name": "Twill & Thread Analytics",
+  "description": "Interactive retail sales dashboard for visualizing product performance and revenue trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
